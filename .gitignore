@@ -1,0 +1,32 @@
+# Config files
+config/config.php
+.env
+
+# Logs
+logs/
+*.log
+
+# Cache
+cache/*.json
+
+# Uploads (uncomment if you don't want to track uploads)
+# uploads/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tunneling scripts (optional - uncomment if you don't want to track)
+# start-tunnel-*.bat
+
+# Temporary files
+*.tmp
+*.temp

@@ -1,0 +1,152 @@
+/**
+ * Mobile Responsive Enhancements
+ * 
+ * Additional styles for better mobile experience
+ */
+
+/* Mobile Table Improvements */
+@media (max-width: 768px) {
+    /* Make tables more mobile-friendly */
+    .table-responsive {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    
+    .table-responsive table {
+        min-width: 800px; /* Minimum width for table */
+    }
+    
+    /* Stack form elements on mobile */
+    .form-row {
+        flex-direction: column;
+    }
+    
+    /* Better spacing on mobile */
+    .mobile-spacing {
+        gap: 1rem;
+    }
+    
+    /* Hide less important columns on mobile */
+    .mobile-hide {
+        display: none;
+    }
+    
+    /* Make buttons full width on mobile */
+    .btn-mobile-full {
+        width: 100%;
+    }
+    
+    /* Better card layout on mobile */
+    .card-mobile {
+        padding: 1rem;
+    }
+    
+    /* Stack filter controls */
+    .filter-controls {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    /* Better dropdown positioning on mobile */
+    .dropdown-mobile {
+        right: 0;
+        left: 0;
+        width: calc(100vw - 2rem);
+        max-width: none;
+    }
+    
+    /* Improve modal on mobile */
+    .modal-mobile {
+        margin: 1rem;
+        max-height: calc(100vh - 2rem);
+    }
+    
+    /* Better text sizing on mobile */
+    h1 {
+        font-size: 1.875rem;
+    }
+    
+    h2 {
+        font-size: 1.5rem;
+    }
+    
+    h3 {
+        font-size: 1.25rem;
+    }
+    
+    /* Improve input fields on mobile */
+    input, select, textarea {
+        font-size: 16px; /* Prevents zoom on iOS */
+    }
+    
+    /* Better touch targets */
+    button, a {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Stack action buttons */
+    .action-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .action-buttons > * {
+        width: 100%;
+    }
+}
+
+/* Tablet improvements */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .tablet-hide {
+        display: none;
+    }
+    
+    .tablet-stack {
+        flex-direction: column;
+    }
+}
+
+/* Small mobile devices */
+@media (max-width: 480px) {
+    /* Reduce padding on very small screens */
+    .container-mobile {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    /* Smaller text on very small screens */
+    .text-mobile-sm {
+        font-size: 0.875rem;
+    }
+    
+    /* Compact buttons */
+    .btn-compact {
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+    }
+}
+
+/* Landscape mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .landscape-hide {
+        display: none;
+    }
+}
+
+/* Print styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .print-full-width {
+        width: 100% !important;
+    }
+    
+    table {
+        page-break-inside: avoid;
+    }
+}
